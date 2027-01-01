@@ -6,7 +6,7 @@ This repository tracks my progress, exercises, and programming skills throughout
 
 My goal is to strengthen my Python fundamentals, improve my problem-solving skills, and build a solid foundation in data analysis.
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ENAA-SAS-Python-Journey/
@@ -34,9 +34,9 @@ ENAA-SAS-Python-Journey/
     └── essais4.py
 ```
 
-## 📚 Learning Blocks
+##  Learning Blocks
 
-### 🔹 Block 1 — Python Fundamentals
+###   Block 1 — Python Fundamentals
 
 **Main topics:**
 
@@ -56,7 +56,7 @@ ENAA-SAS-Python-Journey/
 - Calculating a duration.
 - Giving change.
 
-### 🔹 Block 2 — Conditional Statements
+###   Block 2 — Conditional Statements
 
 **Main topics:**
 
@@ -72,7 +72,7 @@ ENAA-SAS-Python-Journey/
 - Determining the sign of a product.
 - Solving conditional logic challenges.
 
-### 🔹 Block 3 — Loops and Iteration
+###   Block 3 — Loops and Iteration
 
 **Main topics:**
 
@@ -87,7 +87,7 @@ ENAA-SAS-Python-Journey/
 - Calculating the sum from 1 to N using a loop.
 - Practicing iterative problem-solving.
 
-### 🔹 Block 4 — Ongoing Practice
+###   Block 4 — Ongoing Practice
 
 This block marks the next stage of my Python practice.
 
@@ -107,7 +107,7 @@ I will add exercises and projects as I progress.
 - **Git** — Version control.
 - **GitHub** — Project hosting and progress tracking.
 
-## 🎯 Learning Objectives
+##   Learning Objectives
 
 - Solve problems independently.
 - Write clear, easy-to-understand Python code.
@@ -115,7 +115,7 @@ I will add exercises and projects as I progress.
 - Practice consistently through hands-on exercises.
 - Build a strong foundation in data analysis.
 
-## 📈 Progress
+##   Progress
 
 I will continue updating this repository as I progress through the ENAA SAS program.
 
