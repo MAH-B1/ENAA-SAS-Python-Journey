@@ -1,4 +1,4 @@
-# # ENAA SAS — Python Learning Journey 🐍
+# # ENAA SAS — Python Learning Journey 
 
 Welcome to my **Python learning journey** in the **ENAA SAS – Data Analysis Program**.
 
